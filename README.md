@@ -40,16 +40,17 @@ Grab the latest build from GitHub Releases:
 
 ➡️ **[Latest Release](https://github.com/RuyimgByCN/MyTermX-Releases/releases/latest)**
 
-Current latest: **v0.5.0** · Published **2026-12-12**
+Current latest: **v0.5.1** · Published **2026-12-18**
 
 | Platform | Artifact | Notes |
 |---|---|---|
-| macOS (Apple Silicon) | [`MyTermX_0.5.0_aarch64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_aarch64.dmg) | M-series Macs |
-| macOS (Intel) | [`MyTermX_0.5.0_x64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64.dmg) | Intel Macs |
-| Windows (x64) | [`MyTermX_0.5.0_x64-setup.exe`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64-setup.exe) | NSIS installer |
-| Windows (x64) | [`MyTermX_0.5.0_x64_en-US.msi`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64_en-US.msi) | MSI installer |
-| Linux (amd64) | [`MyTermX_0.5.0_amd64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_amd64.deb) | Debian / Ubuntu package |
-| Linux (amd64) | [`MyTermX_0.5.0_amd64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_amd64.AppImage) | AppImage |
+| macOS (Apple Silicon) | [`MyTermX_0.5.1_aarch64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_aarch64.dmg) | M-series Macs |
+| macOS (Intel) | [`MyTermX_0.5.1_x64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_x64.dmg) | Intel Macs |
+| Windows (x64) | [`MyTermX_0.5.1_x64-setup.exe`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_x64-setup.exe) | NSIS installer |
+| Linux (arm64) | [`MyTermX_0.5.1_arm64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_arm64.deb) | Debian / Ubuntu package |
+| Linux (arm64) | [`MyTermX_0.5.1_aarch64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_aarch64.AppImage) | AppImage |
+| Linux (amd64) | [`MyTermX_0.5.1_amd64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_amd64.deb) | Debian / Ubuntu package |
+| Linux (amd64) | [`MyTermX_0.5.1_amd64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_amd64.AppImage) | AppImage |
 
 Each release also attaches `SHA256SUMS.txt` for verifying the downloads.
 Android and iOS builds are not published yet; the current release covers
@@ -61,13 +62,22 @@ desktop platforms only.
 ### 📦 Installation
 
 #### macOS
+
+Install via Homebrew Cask:
+
+```bash
+brew tap ruyimgbycn/tap
+brew install --cask mytermx
+```
+
+Or install manually from the `.dmg`:
 1. Download the matching `.dmg`.
 2. Open it and drag **MyTermX** into **Applications**.
 3. If macOS blocks the first launch: open *System Settings → Privacy & Security*
    and click **Open Anyway**.
 
 #### Windows
-1. Download the `.exe` or `.msi` installer.
+1. Download the `.exe` installer.
 2. Run it and follow the prompts.
 3. If SmartScreen warns, click **More info → Run anyway**.
 
@@ -114,16 +124,17 @@ Android 与 iOS。它为你的每一台设备带来现代、精致的终端体�
 
 ➡️ **[最新版本](https://github.com/RuyimgByCN/MyTermX-Releases/releases/latest)**
 
-当前最新：**v0.5.0** · 发布时间：**2026-12-12**
+当前最新：**v0.5.1** · 发布时间：**2026-12-18**
 
 | 平台 | 文件名 | 说明 |
 |---|---|---|
-| macOS（Apple Silicon） | [`MyTermX_0.5.0_aarch64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_aarch64.dmg) | M 系列芯片 Mac |
-| macOS（Intel） | [`MyTermX_0.5.0_x64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64.dmg) | Intel Mac |
-| Windows（x64） | [`MyTermX_0.5.0_x64-setup.exe`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64-setup.exe) | NSIS 安装包 |
-| Windows（x64） | [`MyTermX_0.5.0_x64_en-US.msi`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_x64_en-US.msi) | MSI 安装包 |
-| Linux（amd64） | [`MyTermX_0.5.0_amd64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_amd64.deb) | Debian / Ubuntu 软件包 |
-| Linux（amd64） | [`MyTermX_0.5.0_amd64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.0/MyTermX_0.5.0_amd64.AppImage) | AppImage |
+| macOS（Apple Silicon） | [`MyTermX_0.5.1_aarch64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_aarch64.dmg) | M 系列芯片 Mac |
+| macOS（Intel） | [`MyTermX_0.5.1_x64.dmg`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_x64.dmg) | Intel Mac |
+| Windows（x64） | [`MyTermX_0.5.1_x64-setup.exe`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_x64-setup.exe) | NSIS 安装包 |
+| Linux（arm64） | [`MyTermX_0.5.1_arm64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_arm64.deb) | Debian / Ubuntu 软件包 |
+| Linux（arm64） | [`MyTermX_0.5.1_aarch64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_aarch64.AppImage) | AppImage |
+| Linux（amd64） | [`MyTermX_0.5.1_amd64.deb`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_amd64.deb) | Debian / Ubuntu 软件包 |
+| Linux（amd64） | [`MyTermX_0.5.1_amd64.AppImage`](https://github.com/RuyimgByCN/MyTermX-Releases/releases/download/v0.5.1/MyTermX_0.5.1_amd64.AppImage) | AppImage |
 
 每个版本同时附带 `SHA256SUMS.txt`，可用于校验下载文件。
 Android 与 iOS 安装包暂未发布，当前版本仅提供桌面端。
@@ -133,12 +144,21 @@ Android 与 iOS 安装包暂未发布，当前版本仅提供桌面端。
 ### 📦 安装
 
 #### macOS
+
+通过 Homebrew Cask 安装：
+
+```bash
+brew tap ruyimgbycn/tap
+brew install --cask mytermx
+```
+
+或手动下载 `.dmg` 安装：
 1. 下载对应的 `.dmg` 文件。
 2. 打开并将 **MyTermX** 拖入 **应用程序（Applications）**。
 3. 首次启动若被 macOS 拦截：打开 *系统设置 → 隐私与安全性*，点击 **仍要打开**。
 
 #### Windows
-1. 下载 `.exe` 或 `.msi` 安装包。
+1. 下载 `.exe` 安装包。
 2. 运行并按提示安装。
 3. 若 SmartScreen 提示风险，点击 **更多信息 → 仍要运行**。
 
